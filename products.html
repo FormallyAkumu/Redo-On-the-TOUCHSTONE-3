@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/bakery-logo.png" alt="North Star Bakery logo with a glowing star over a loaf of bread">
+    <h1>Our Products</h1>
+    <p>Fresh from the oven every day</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container">
+      <section id="favorites-summary" class="is-empty">
+        <h2>Your Favorites</h2>
+        <p>Save the items you love so you can quickly reference them when placing a pre-order.</p>
+        <ul id="favorites-list">
+          <li>No favorites yet. Click “Add to Favorites” on any product.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Breads</h2>
+        <img src="images/bakery-bread.jpg" alt="Assortment of freshly baked artisan bread loaves on a cooling rack">
+        <p>We bake a rotating selection of crusty sourdough, soft sandwich loaves, baguettes, and seasonal specialty breads. Most loaves are available daily; some specialty breads rotate by day of the week.</p>
+        <p><strong>Pricing range:</strong> $5 – $9 per loaf</p>
+        <button type="button" class="fav-btn" id="fav-btn-breads">☆ Add to Favorites</button>
+      </section>
+
+      <section>
+        <h2>Pastries</h2>
+        <p>Flaky croissants, sticky buns, fruit danishes, muffins, and cookies made with real butter and seasonal fruit. Perfect for breakfast or an afternoon treat.</p>
+        <p><strong>Pricing range:</strong> $2.50 – $5.50 each</p>
+        <button type="button" class="fav-btn" id="fav-btn-pastries">☆ Add to Favorites</button>
+      </section>
+
+      <section>
+        <h2>Cakes &amp; Special Orders</h2>
+        <p>Custom layer cakes, sheet cakes, and celebration desserts. We can accommodate many dietary requests with advance notice. Contact us to discuss flavors, sizes, and pickup times.</p>
+        <p><strong>Pricing range:</strong> Starting at $28 for a standard 8-inch cake</p>
+        <button type="button" class="fav-btn" id="fav-btn-cakes">☆ Add to Favorites</button>
+      </section>
+
+      <section>
+        <h2>Signature Loaf</h2>
+        <figure>
+          <img src="images/bakery-signature-loaf.jpg" alt="North Star Bakery signature sourdough loaf with a deep golden crust and open crumb">
+          <figcaption>Our Signature Sourdough Loaf — naturally leavened, baked in a steam oven, and finished with a crisp crust. Available daily.</figcaption>
+        </figure>
+        <button type="button" class="fav-btn" id="fav-btn-signature">☆ Add to Favorites</button>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery. Handmade with care in our neighborhood.</p>
+    <p>Contact us for pre-orders and catering inquiries.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
